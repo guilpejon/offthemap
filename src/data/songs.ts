@@ -172,6 +172,7 @@ export const sections: Section[] = [
       { title: "Don't Forget Me", artist: 'Red Hot Chili Peppers', length: '4:35', bpm: 62, key: '8A' },
       { title: 'Under the Bridge', artist: 'Red Hot Chili Peppers', length: '4:24', bpm: 83, key: '12B' },
       { title: 'Minor Thing', artist: 'Red Hot Chili Peppers', length: '3:01', bpm: 122, key: '11A' },
+      { title: 'Me & My Friends', artist: 'Red Hot Chili Peppers', length: '3:10', bpm: 100, key: '7A' },
       { title: 'Times Like These', artist: 'Foo Fighters', length: '4:38', bpm: 145, key: '9B' },
       { title: 'Learn to Fly', artist: 'Foo Fighters', length: '3:54', bpm: 136, key: '1B' },
       { title: 'These Days', artist: 'Foo Fighters', length: '5:26', bpm: 136, key: '1B' },
